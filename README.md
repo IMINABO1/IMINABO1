@@ -1,76 +1,61 @@
-# Hi there, I'm Iminabo Roberts! 👋
+<h1 align="center">Hey there, I'm Iminabo 👋</h1>
 
-### 🚀 Software Engineer | Machine Learning Engineer | Hardware & Systems
+<p align="center">
+  <b>Software + ML Engineer</b> who lives where software meets the metal.<br/>
+  CS &amp; EE @ Grambling State · packet pipelines that close timing, CUDA kernels that beat the CPU, agents that price their own uncertainty.
+</p>
 
-I'm a Computer Science **and** Electrical Engineering student at Grambling State University (GPA 3.88, graduating May 2028). I like the layer where software meets the metal — packet pipelines that have to close timing, CUDA kernels that have to beat the CPU, agents that have to price their own uncertainty. I build it, then I try to break it and write down what actually happened. The `problems_encountered.md` in my repos is usually the most interesting file.
+<p align="center">
+  <a href="https://react-portfolio-tau-dun.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/iminabo-roberts/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:iminaboroberts@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
-🌐 **[Portfolio](https://react-portfolio-tau-dun.vercel.app/)** | 💼 **[LinkedIn](https://www.linkedin.com/in/iminabo-roberts/)** | 📧 **iminaboroberts@gmail.com**
+<p align="center">
+  <b>Languages</b><br/>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,cpp,c,java,ts,js,swift,kotlin,ocaml,r,html,css&perline=12"/></a>
+</p>
 
----
-
-## Toolbox
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Python, C++, C, Java, JavaScript/TypeScript, SystemVerilog, CUDA C++, Swift, Kotlin, OCaml, R, HTML/CSS |
-| **ML & Data** | PyTorch, TensorFlow, HuggingFace, SageMaker, NumPy, Pandas, Scikit-learn, Apache Spark, Tableau |
-| **Systems & Hardware** | Xilinx Vivado, cocotb, Arduino, Raspberry Pi, ROS2, Fusion 360 / Onshape CAD, NI Multisim, I2C, Kali Linux |
-| **Backend & Infra** | Node.js, FastAPI, Flask, gRPC, Kafka, Docker/Kubernetes, AWS (EKS, S3, SageMaker), GCP, MySQL, MongoDB, Grafana |
+<p align="center">
+  <b>ML · Backend · Systems</b><br/>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,fastapi,flask,nodejs,kafka,docker,kubernetes,aws,gcp,mysql,mongodb,grafana,arduino,raspberrypi,ros,linux&perline=9"/></a>
+</p>
 
 ---
 
 ## 💼 Experience
 
-### 🍎 Apple — Machine Learning Engineering Intern, *Xcode Intelligence*
-*May 2026 – Aug 2026*
-*   Built a recursive self-improving loop for Xcode coding agents that consolidates and replays their own history.
-*   Designed a heartbeat that continuously updates and merges stored context to steer generation.
-*   Built an evaluation harness benchmarking agent performance — **measured a 69% gain at lower cost.**
+**🍎 Apple** — ML Engineering Intern, *Xcode Intelligence* · *May – Aug 2026*
+Built a recursive self-improving loop for Xcode coding agents that replays their own history, with a heartbeat that merges stored context to steer generation. Evaluation harness **measured a 69% gain at lower cost.**
 
-### 🔵 Google — Open Source Contributor, *[TestRun](https://github.com/google/testrun)*
-*April 2026*
-*   Added **static IP support** to Google TestRun, which previously handled only DHCP assignment.
-*   Investigated and resolved test-execution inconsistencies by debugging across distributed workflows.
-*   Collaborated with maintainers through issue discussions and code reviews to align fixes with project architecture.
+**🎮 GotGames** — ML Engineering Intern, *AI Integration* · *Aug – Dec 2025*
+Scaled backend throughput **30%** running PyTorch/HuggingFace inference on EKS over gRPC, automated SageMaker retraining, and cut downtime with Grafana monitoring.
 
-### 🎮 GotGames — Machine Learning Engineering Intern, *AI Integration Team*
-*Aug 2025 – Dec 2025*
-*   Scaled backend throughput **30%** by running PyTorch/HuggingFace inference on EKS with gRPC and S3-backed services.
-*   Automated retraining on AWS SageMaker with datasets in S3, ensuring continuous model updates.
-*   Reduced downtime by implementing monitoring with Grafana.
+**🔵 Google** — Open Source Contributor, *[TestRun](https://github.com/google/testrun)* · *Apr 2026*
+Added **static IP support** to a project that previously handled only DHCP, and resolved test-execution inconsistencies across distributed workflows.
 
-### 🔬 Grambling State University & LaSPACE — Physics Research Assistant
-*Sep 2025 – Present*
-*   Investigating temperature and surfactant effects on nanoparticle size measurement via Dynamic Light Scattering.
-*   Statistical validation and modeling in Python (NumPy/Pandas), improving nanoparticle characterization accuracy for laser-ablation research.
+**📈 IMC Trading** — Prosperity Algorithmic Trading Challenge · *Mar – Apr 2025*
+Priced auction bids under strategic uncertainty with game theory and probability-weighted expected value. **Top 10% of 12,000+ teams.**
 
-### 📈 IMC Trading — Prosperity Challenge, *Global Algorithmic Trading Competition*
-*Mar 2025 – Apr 2025*
-*   Applied game theory and decision theory to price auction bids under strategic uncertainty.
-*   Ranked strategies by probability-weighted expected value on z-scored surfaces in pandas.
-*   **Placed in the top 10% of 12,000+ teams.**
-
-### 🤖 Grambling State University — Robotics / Hardware Engineering Intern
-*Jan 2025 – Apr 2025*
-*   Built a chest-worn heartbeat monitor in C++ on Arduino, streaming live waveforms to a display.
-*   Detected arrhythmias via real-time signal analysis using I2C and oscilloscope diagnostics.
-
-### 🦾 AI & Robotics Lab (MIT / MTN sponsored) — Robotics Engineer Intern
-*Sep 2023 – May 2024*
-*   Earned a spot in a competitive program with a **21% acceptance rate**.
-*   Enhanced robot mobility **75%** developing in Java on Ubuntu with Raspberry Pi.
-*   Mentored a Nigerian FIRST Robotics team on low-level concepts, Android Studio, the FTC SDK, and Onshape CAD.
+**🦾 AI & Robotics Lab** (MIT / MTN sponsored) — Robotics Engineer Intern · *Sep 2023 – May 2024*
+Earned a spot in a program with a **21% acceptance rate**; improved robot mobility **75%** (Java on Ubuntu + Raspberry Pi) and mentored a Nigerian FIRST Robotics team.
 
 <details>
-<summary><b>Earlier roles</b></summary>
+<summary><b>Earlier roles & research</b></summary>
 
-**💡 Intel — Student Ambassador** *(Feb 2025 – Sep 2025)* · Invitation-only program recognizing top student leaders in AI and software development. Led workshops and peer sessions on Intel technologies including oneAPI and OpenVINO.
+<br/>
 
-**🏢 Super Original Corps — Software Development Intern, Backend Team** *(Jun 2023 – Sep 2024)* · Automated real-time data collection for 70 clients, boosting analytics 50% (Python, Pandas, Scikit-learn). Led a 5-member team building a scalable UI in JS/Node/Next/React.
+**🔬 Grambling State & LaSPACE — Physics Research Assistant** *(Sep 2025 – Present)* · Modeling temperature/surfactant effects on nanoparticle sizing via Dynamic Light Scattering, with statistical validation in Python.
 
-**🧩 Fladov — Software Engineer Intern, Machine Learning Team** *(Aug 2023 – Sep 2024)* · Boosted service speed 30% scaling backend systems with Kubernetes and PHP. Engineered a TensorFlow/HuggingFace model for business analytics. Ran Agile Scrum workflows.
+**🤖 Grambling State — Robotics / Hardware Intern** *(Jan – Apr 2025)* · Built a chest-worn heartbeat monitor in C++ on Arduino, detecting arrhythmias via real-time I2C signal analysis.
 
-**✍️ The WAAS Project — Technical Writing & SWE Tutor Intern** *(Dec 2022 – May 2023)* · Early-stage edtech startup delivering Web3 and software education across Africa. Produced onboarding documentation and tutored students on backend systems and crypto fundamentals.
+**💡 Intel — Student Ambassador** *(Feb – Sep 2025)* · Invitation-only program for top student leaders in AI; led workshops on oneAPI and OpenVINO.
+
+**🏢 Super Original Corps — Backend SWE Intern** *(2023 – 2024)* · Automated real-time data collection for 70 clients, boosting analytics 50%; led a 5-person team on a scalable JS/Node/Next UI.
+
+**🧩 Fladov — ML Engineer Intern** *(2023 – 2024)* · Scaled backend 30% with Kubernetes/PHP and shipped a TensorFlow/HuggingFace analytics model under Agile Scrum.
+
+**✍️ The WAAS Project — Technical Writer & SWE Tutor** *(2022 – 2023)* · Edtech startup teaching Web3 and software across Africa; built onboarding docs and tutored backend fundamentals.
 
 </details>
 
@@ -78,106 +63,70 @@ I'm a Computer Science **and** Electrical Engineering student at Grambling State
 
 ## 🔬 Selected Projects
 
-### ⚡ [fluxNIC](https://github.com/IMINABO1/fluxNIC) — Programmable FPGA Network Data Plane
-*SystemVerilog*
-*   A SystemVerilog pipeline parsing Ethernet / IPv4 / UDP to drop, forward, timestamp, or rewrite.
-*   Pipelined a **4-stage datapath on 64-bit AXI-Stream at one word per cycle**, loading flow tables over AXI-Lite.
-*   Verified with randomized cocotb testbenches, **targeting 250 MHz** while trading pipeline depth against latency and LUTs.
+**⚡ [fluxNIC](https://github.com/IMINABO1/fluxNIC)** — Programmable FPGA Network Data Plane · *SystemVerilog*
+A 4-stage pipeline parsing Ethernet/IPv4/UDP to drop, forward, timestamp or rewrite on 64-bit AXI-Stream at one word/cycle. Verified with randomized cocotb, **targeting 250 MHz.**
 
-### 🐝 [FractalHive](https://github.com/IMINABO1/fractal_hive) — Compute-Auction Mandelbrot Renderer
-*OCaml & Unix sockets*
-*   An OCaml tile server where image tiles **bid for compute**, so high-detail boundary regions render first.
-*   Parallelized across N Domain workers pulling from a bid-sorted queue via a **lock-free atomic cursor**.
-*   **Cut render time 2.44×** by letting drained workers steal across markets — utilization went from 35% to 88%.
+**🐝 [FractalHive](https://github.com/IMINABO1/fractal_hive)** — Compute-Auction Mandelbrot Renderer · *OCaml*
+Image tiles **bid for compute** so high-detail regions render first, parallelized across Domain workers via a lock-free atomic cursor. **Cut render time 2.44×** (35% → 88% utilization).
 
-### 📊 [SynthFlow](https://github.com/IMINABO1/SynthFlow) — Generative Models for Limit Order Books
-*Python & C++*
-*   Built a WGAN-GP *and* a diffusion model in PyTorch on FI-2010 limit order books.
-*   **Raised generated book validity from 0% to 100%** with a cumulative-softplus gap generator — validity by construction, not by penalty.
-*   Evaluated on spread, depth, and order imbalance against real market data.
+**📊 [SynthFlow](https://github.com/IMINABO1/SynthFlow)** — Generative Models for Limit Order Books · *Python / C++*
+A WGAN-GP and a diffusion model on FI-2010 order books. **Raised generated book validity from 0% to 100%** with a cumulative-softplus gap generator — validity by construction.
 
-### 🎴 [Pokémon TCG AI Agent](https://github.com/IMINABO1/Pokemon_tcg_ai_battle) — Search Under Imperfect Information
-*Python & C++*
-*   Shipped a heuristic agent to a live Kaggle ladder of roughly **5,000 competing teams**.
-*   Built **Perfect Information Monte Carlo** search over the competition's C++ forward model, averaging over sampled hands.
-*   Modeled hidden opponent hands via determinization sampling, weighting guesses by observed play patterns.
+**🎴 [Pokémon TCG Agent](https://github.com/IMINABO1/Pokemon_tcg_ai_battle)** — Search Under Imperfect Information · *Python / C++*
+Perfect-Information Monte Carlo search over a C++ forward model with determinization sampling of hidden hands. Shipped to a live Kaggle ladder of **~5,000 teams.**
 
-### 📉 [BidBeam](https://github.com/IMINABO1/BidBeam) — Order Book Engine & Market Data Pipeline
-*C++ & Python*
-*   A C++ order book engine publishing trades to Kafka with asynchronous librdkafka callbacks.
-*   Handled concurrency with one thread per instrument bridged into an asyncio event loop.
-*   Streamed real-time market data over gRPC and WebSocket with backpressure on a 100 ms timeout.
+**🎥 [CudaCornerTracker](https://github.com/RBelex-007/Cuda_CornerTrack)** — Real-Time GPU Vision · *C++ / CUDA*
+Shi–Tomasi corner detection on CUDA GpuMat — **60 FPS on an RTX 3050, 4× the CPU baseline** via optimized memory transfers.
 
-### 🎥 [CudaCornerTracker](https://github.com/RBelex-007/Cuda_CornerTrack) — Real-Time GPU Vision Pipeline
-*C++ & CUDA*
-*   Shi–Tomasi corner detection on CUDA using GpuMat, `cudaimgproc`, and `cudaarithm`.
-*   **60 FPS on an RTX 3050 — 4× faster than the CPU baseline** via optimized memory transfers.
-
-### 🧠 [Project ATHENA](https://github.com/IMINABO1/A.T.H.E.N.A.) — Natural Language Desktop Agent
-*Python & Java*
-*   A multimodal assistant combining screen vision, LLM parsing, and voice commands to automate app workflows.
-*   Semantic search across the device file system using embeddings to contextualize prompts.
-*   Streamed audio output before model completion for **sub-150 ms time-to-first-response**. Extending to Android via Appium.
-
-### 👻 AutoMCP — Automated MCP Tool Generation *(IBM Dev Days)*
-*Python*
-*   A Playwright agent deriving read **and** write MCP tools from a URL via the accessibility tree.
-*   Parallelized network analyzer generating async Python tools, **filtering 70% of noise**.
-*   Self-healing auth for CSRF and cookies, eliminating manual agent re-login.
-
-### 🦵 [SmartKnee](https://github.com/TonAldo48/devdays-healthtech) — Wearable Injury-Risk Sensing · *[dashboard](https://smartsleevedashboard.vercel.app/)*
-*C++ & Python*
-*   Bilateral knee sensors in C++ on Arduino Nano BLE streaming IMU data over Bluetooth.
-*   Trained an **LSTM risk model** on movement time series to flag injury risk against baseline patterns.
-*   Computed 5 movement metrics from raw IMU samples **at 200 Hz on device**, streamed to a Vercel dashboard over WebSockets.
-
-### 🧩 [Prisma](https://github.com/IMINABO1/HackMIT-_2025_Prisma) — Context-Aware Study Extension *(HackMIT 2025)*
-*JavaScript & Python*
-*   A Chrome extension injecting AI nudges via Node.js, Tailwind, and the OpenAI/Claude APIs.
-*   Supabase memory with embedding search, recalling past interactions to personalize guidance.
-*   **Sub-200 ms hint latency and 65% distraction reduction.**
+**🧠 [Project ATHENA](https://github.com/IMINABO1/A.T.H.E.N.A.)** — Natural-Language Desktop Agent · *Python / Java*
+Multimodal assistant fusing screen vision, LLM parsing and voice, with embedding search over the file system and **sub-150 ms time-to-first-response.**
 
 <details>
 <summary><b>More projects</b></summary>
 
-*   **[Matrix Multiplier](https://github.com/IMINABO1/Matrix_Multiplier)** — naive and tiled matmul kernels in CUDA C++ and Numba; optimized shared-memory tiling and block scheduling, benchmarked to find the crossover.
-*   **[ClassSync](https://github.com/AdrDube/Classync)** *(Apple HBCU C2)* — native iOS attendance automation via real-time presence detection; Nearby Share + Firebase + MVVM, **75% check-in latency reduction**.
-*   **[MissDiagnosis AI](https://github.com/IMINABO1/MissDiagnosis)** *(Notion Hackathon '24 — 3rd place)* — team lead; microservices AI chatbot for real-time diagnostic suggestions using GPT-4, VGG19, and RL on medical imaging. **92% accuracy.**
-*   **[TheraPlane](https://theraplane-hlu6.onrender.com/)** *(HackHarvard '24)* — an AI therapist with RAG over ChromaDB, guided by HCI principles for emotional accessibility.
-*   **Project CODY** *(UNILAG AIRLAB)* — hardware lead & PM on an autonomous tour-guide robot; navigation via Arduino + Raspberry Pi, **+75% mobility, +70% speed**.
-*   **SwiftScan** — offline-first QR scanner; Core Data, AVFoundation, SwiftUI/UIKit.
-*   **[Image2Sound](https://github.com/IMINABO1/Image2Sound)** — RGB→HSV, hue mapped to pitch across three octaves; 64× pixel reduction via average pooling, two-voice polyphony.
-*   **[Portfolio Optimization](https://github.com/RBelex-007/Optimal_Portfolio)** — Modern Portfolio Theory to maximize Sharpe ratio; YFinance, Pandas, Matplotlib, Seaborn.
+<br/>
+
+- **[BidBeam](https://github.com/IMINABO1/BidBeam)** — C++ order book engine publishing trades to Kafka, one thread per instrument bridged into asyncio, streamed over gRPC/WebSocket with backpressure.
+- **[Prisma](https://github.com/IMINABO1/HackMIT-_2025_Prisma)** *(HackMIT 2025)* — Chrome extension injecting AI study nudges; Supabase embedding memory, **sub-200 ms hints, 65% distraction reduction.**
+- **[SmartKnee](https://github.com/TonAldo48/devdays-healthtech)** — bilateral knee IMU sensors on Arduino Nano BLE + an LSTM injury-risk model at **200 Hz on device**, streamed to a [dashboard](https://smartsleevedashboard.vercel.app/).
+- **AutoMCP** *(IBM Dev Days)* — Playwright agent deriving read/write MCP tools from a URL via the accessibility tree; self-healing auth, **70% noise filtered.**
+- **[Matrix Multiplier](https://github.com/IMINABO1/Matrix_Multiplier)** — naive vs. tiled matmul kernels in CUDA C++ and Numba, benchmarked to find the crossover.
+- **[MissDiagnosis AI](https://github.com/IMINABO1/MissDiagnosis)** *(Notion Hackathon '24, 3rd)* — microservices diagnostic chatbot with GPT-4, VGG19 and RL on medical imaging. **92% accuracy.**
+- **[Image2Sound](https://github.com/IMINABO1/Image2Sound)** — RGB→HSV with hue mapped to pitch across three octaves; two-voice polyphony.
+- **Game-playing RL** — [Super Mario Bros](https://github.com/IMINABO1/SuperMario-AI), [Sonic 2](https://github.com/IMINABO1/Sonic-AI), and the [Google Dino game](https://github.com/IMINABO1/Google-Dino-AI) — all RL, all slightly cursed.
 
 </details>
 
 ---
 
-## 🏆 Honors & Awards
+## 🏆 Honors
 
-*   **FIRST Tech Robotics Challenge** — National Winners · **Inspire Award**
-*   **National Informatics Olympiad** — Finalist
-*   **Putnam** competitor
-*   **Microsoft Imagine Cup** — Pre-Semifinalist
-*   **Notion Hackathon** — 3rd place · **GDSC Coding Competition** — 2nd place
-*   **Nexus Louisiana DevDays ClimateTech** — Finalist · **BeSmart Hackathon** — Finalist
+`FIRST Tech Robotics — National Winners, Inspire Award` · `National Informatics Olympiad — Finalist` · `Putnam competitor` · `Microsoft Imagine Cup — Pre-Semifinalist` · `Notion Hackathon — 3rd` · `GDSC Coding Comp — 2nd` · `Nexus LA DevDays ClimateTech — Finalist`
 
 ---
 
-## 🌟 Heart & Leadership
+## 🤝 Community & Leadership
 
-I believe in lifting others as I climb. Technology is empty without community, and these are the spaces where I pour my energy outside of building software:
-
-*   **ColorStack @ Grambling State — Academic Chair** *(Jan 2025 – Present)*: Supporting Black & Latinx computer science students throughout their college careers; organizing workshops and helping members work through hard technical problems.
-*   **NSBE @ Grambling State — Community Service Chair** *(Feb 2025 – Present)*: Coordinating STEM outreach events and mobilizing members to mentor local students.
-*   **Grambling Robotics Club — Vice President** *(Aug 2025 – Present)*: Leading weekly design-and-prototyping sessions; training peers in Arduino IDE, ROS2, Fusion 360, Onshape CAD, and TinkerCAD.
-*   **Competitive Programming Club — Head**: Built **[CF:ICPC](https://github.com/IMINABO1/GramblingXICPC)**, a training platform for our 8-person ICPC team — ~220 Codeforces problems in a prerequisite-gated skill tree, per-member progress tracking, and a 10,700-problem similarity graph. A "Codeforces 220" built for ICPC's mathematical breadth rather than interview pattern-matching.
-*   **Programs & fellowships**: Bloomberg Accelerator Fellow · Intel Student Ambassador · NVIDIA Summer Bridge · eBay Pathways · LS-LAMP Research Intern · Brilliant Black Minds (Karat) · Earl Lester Honors College · ACM · Lantern Network · General Assembly Immersive
+- **ColorStack @ Grambling — Academic Chair** · supporting Black & Latinx CS students through workshops and hard technical problems.
+- **NSBE @ Grambling — Community Service Chair** · coordinating STEM outreach and student mentorship.
+- **Grambling Robotics Club — Vice President** · weekly design/prototyping in Arduino, ROS2, Fusion 360 & Onshape.
+- **Competitive Programming Club — Head** · built **[CF:ICPC](https://github.com/IMINABO1/GramblingXICPC)**, a prerequisite-gated skill tree of ~220 Codeforces problems over a 10,700-problem similarity graph for our ICPC team.
+- **Fellowships** · Bloomberg Accelerator · Intel Student Ambassador · NVIDIA Summer Bridge · eBay Pathways · LS-LAMP Research · Brilliant Black Minds (Karat)
 
 ---
 
-### 📚 What I'm Up To Outside of Code
+<details>
+<summary><b>📊 GitHub Stats</b></summary>
 
-*   **Teaching models to play games for fun:** [Super Mario Bros](https://github.com/IMINABO1/SuperMario-AI), [Sonic 2](https://github.com/IMINABO1/Sonic-AI), and the [Google Dino game](https://github.com/IMINABO1/Google-Dino-AI) — all reinforcement learning, all slightly cursed.
-*   **Writing things down:** every serious repo of mine ships a `journal.md` and a `problems_encountered.md`. The failures are the useful part, and I'd rather publish them than pretend the first approach worked.
-*   **Robotics for its own sake** — FIRST alum, and I still like putting sensors on things that don't strictly need sensors.
+<br/>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=IMINABO1&theme=tokyonight&count_private=true&show_icons=true&hide_border=true"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IMINABO1&layout=compact&theme=tokyonight&count_private=true&hide_border=true"/>
+</p>
+
+</details>
+
+<p align="center">
+  <i>Every serious repo of mine ships a <code>journal.md</code> and a <code>problems_encountered.md</code> — the failures are the useful part, so I publish them.</i>
+</p>
